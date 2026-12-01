@@ -1,0 +1,29 @@
+KKEmblem — GBA火焰纹章转译器
+
+Copyright © 2026 ming_li_wu_hua
+
+本软件当前免费提供，开发者保留对自有代码及素材依法享有的权利。
+
+本软件为独立开发的非官方项目，与 Nintendo、Intelligent Systems 无官方关联。
+
+本软件不提供游戏 ROM，用户需自行提供合法取得的游戏文件。
+
+本软件按现状提供，在适用法律允许的范围内，不保证所有游戏及改版的兼容性。
+
+第三方组件遵循各自的许可证，本声明不限制这些许可证赋予用户的权利。
+
+---
+
+KKEmblem — GBA Fire Emblem recompiler
+
+Copyright © 2026 ming_li_wu_hua
+
+This software is currently provided free of charge. The developer reserves the rights lawfully held in the developer’s own code and assets.
+
+This is an independently developed, unofficial project and is not affiliated with Nintendo or Intelligent Systems.
+
+No game ROMs are provided. Users must supply their own lawfully obtained game files.
+
+The software is provided as is. To the extent permitted by applicable law, compatibility with all games and ROM hacks is not guaranteed.
+
+Third-party components are subject to their respective licenses. This notice does not restrict any rights granted under those licenses.
