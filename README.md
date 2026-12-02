@@ -37,6 +37,12 @@ KKEmblem 是一款专为 GBA《火焰纹章》系列及其改版游戏打造的�
 - FE7：《烈火之剑》
 - FE8：《圣魔之光石》
 
+<img width="587" height="404" alt="image" src="https://github.com/user-attachments/assets/086d9cad-21ac-450f-a0b4-5a7f78fe821e" />
+<img width="587" height="404" alt="image" src="https://github.com/user-attachments/assets/e7d2ffee-fa87-4a36-86df-0d3400a319d2" />
+<img width="587" height="404" alt="image" src="https://github.com/user-attachments/assets/4d3e78be-24f5-41ca-839b-808d491d6299" />
+<img width="587" height="404" alt="image" src="https://github.com/user-attachments/assets/69c28c64-6c5c-404c-a7ee-f2017cc760ea" />
+
+
 项目以兼容不同地区版本及改版游戏为目标。由于部分改版修改了游戏内部结构，某些增强功能可能无法正常使用，并不保证所有 ROM 均完全兼容。
 
 ## 下载与使用
